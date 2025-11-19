@@ -1,0 +1,33 @@
+h1{
+color: yellow;
+}
+body{background-color: rgb(4, 4, 63);
+}
+p{
+    color: white;
+}
+ul{
+    color: yellow;
+    background-color: grey;
+    border-radius: 15px;
+}
+img{
+    height: 80px;
+    width: 100px;
+    border: 5px solid red;
+    border-radius: 20px;
+}
+.olma{
+    color: white;
+}
+div{
+    background-color: grey;
+    border-radius: 20px;
+    border: 5px solid yellow;
+}
+.mars{
+    color: white;
+}
+.olma212{
+    color: white;
+}
